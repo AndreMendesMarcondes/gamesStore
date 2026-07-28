@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/0 - Domain/">
+    <Project Path="GS.Domain/GS.Domain.csproj" Id="bcd8f298-0f03-4bae-ba17-dbf2141ac476" />
+  </Folder>
+  <Project Path="Teste/Teste.csproj" Id="7d7f0f12-baeb-4177-8c50-2d505db54b38" />
+</Solution>
