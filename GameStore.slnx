@@ -1,14 +1,14 @@
 <Solution>
-  <Folder Name="/0 - Domain/">
-    <Project Path="GS.Domain/GS.Domain.csproj" Id="bcd8f298-0f03-4bae-ba17-dbf2141ac476" />
+  <Folder Name="/0 - API/">
+    <Project Path="GS.Api/GS.Api.csproj" Id="73f22a26-61b5-4145-aed3-cd56787a8a74" />
   </Folder>
-  <Folder Name="/1 - Data/">
-    <Project Path="GS.Data/GS.Data.csproj" Id="b1ec0434-e513-474f-af46-34182789ef17" />
-  </Folder>
-  <Folder Name="/2 - Service/">
+  <Folder Name="/1 - Service/">
     <Project Path="GS.Service/GS.Service.csproj" Id="b43ac7e8-2d4a-4c8c-a9d6-f905f557eda5" />
   </Folder>
-  <Folder Name="/3 - API/">
-    <Project Path="GS.Api/GS.Api.csproj" Id="73f22a26-61b5-4145-aed3-cd56787a8a74" />
+  <Folder Name="/2 - Data/">
+    <Project Path="GS.Data/GS.Data.csproj" Id="b1ec0434-e513-474f-af46-34182789ef17" />
+  </Folder>
+  <Folder Name="/3 - Domain/">
+    <Project Path="GS.Domain/GS.Domain.csproj" Id="bcd8f298-0f03-4bae-ba17-dbf2141ac476" />
   </Folder>
 </Solution>

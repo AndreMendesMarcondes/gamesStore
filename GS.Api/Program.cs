@@ -1,3 +1,9 @@
+using GS.Data;
+using GS.Data.Repository;
+using GS.Domain.Interfaces.Repositories;
+using GS.Domain.Interfaces.Services;
+using GS.Service.Service;
+using Microsoft.EntityFrameworkCore;
 
 namespace GS.Api
 {
@@ -13,6 +19,12 @@ namespace GS.Api
             // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
             builder.Services.AddOpenApi();
             builder.Services.AddSwaggerGen();
+
+            builder.Services.AddScoped<IGameService, GameService>();
+            builder.Services.AddScoped<IGameRepository, GameRepository>();
+
+            builder.Services.AddDbContext<MainContext>(options =>
+              options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection")));
 
             var app = builder.Build();
 
